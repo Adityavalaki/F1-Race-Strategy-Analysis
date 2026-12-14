@@ -301,12 +301,18 @@ right matters as much as the volume of data.
 
 ## Figures: status
 
-| Figure | Data | Status |
-|---|---|---|
-| `charts/chart1_power.png` | `analysis5_power.csv` (pooled) | **Needs redraw** from `analysis5_power_robust.csv`. In `make_charts.py`, change the input file, move the "12 races" annotation to 30 races, and update the caption from "Mann-Whitney U" to "within-race regression, 200 trials". |
-| `charts/chart2_importance.png` | `analysis4_importance.csv` | OK: matches the headline model |
-| Undercut curve (suggested) | Predicted-success table above | Not built yet |
-| Tyre compound comparison (suggested) | Within-race estimates above | Not built yet |
+All figures are drawn by `make_charts_v4.py` from the saved CSVs (no race
+loading). Every plotted number is also written to `charts/charts_v4_values.txt`.
+Print-resolution copies are in `charts/hires/`.
+
+| Figure | Poster panel | Data | Status |
+|---|---|---|---|
+| `charts/chart4_tyre_within_race.png` | 04 Tyre wear | `analysis2_stint_slopes.csv` (within-race vs. pooled estimates) | On poster |
+| `charts/chart5_power_robust.png` | 05 Signal needs scale | `analysis5_power_robust.csv`, with `analysis5_power.csv` (pooled) shown for comparison | On poster |
+| `charts/chart6_undercut_gap.png` | 06 Undercut | `analysis3_undercuts.csv` (logistic model with 95% band, observed 1-s bins with Wilson CIs) | On poster |
+| `diagram/architecture_v4.png` | 02 Pipeline | Cropped from `diagram/architecture.drawio.png`, with the wrong "152 GB" footer removed | On poster |
+
+Feature importance (Finding 4) is reported as a table only; it has no chart.
 
 ## Reproduce
 
