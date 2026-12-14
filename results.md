@@ -194,7 +194,7 @@ measured on races the model never saw.
 - 24% better than the simple fixed-stint heuristic
 - Per-fold MAE: 5.28, 5.62, 4.93, 4.72, 4.42
 
-### Feature importance (Chart 2 data)
+### Feature importance
 
 | Feature | Importance |
 |---|---|
@@ -317,7 +317,10 @@ python analysis2_degradation.py     # tyre slopes (slow: scans 66 races)
 python analysis3_undercut.py        # undercut pairs (slow: scans 66 races)
 python analysis4_model.py           # model (caches laps_dataset.csv)
 python analysis4_model_v3.py        # stronger baselines
+python analysis5_power.py           # pooled power curve (comparison only)
 python robustness.py                # within-race tyre model, undercut regression, power curve
+python make_charts_v4.py            # poster charts + architecture diagram
+python make_poster_v6.py            # final/poster_A3_v6.pdf
 ```
 
 Requires Python 3.11 with fastf1, pandas, scipy, scikit-learn, statsmodels.
