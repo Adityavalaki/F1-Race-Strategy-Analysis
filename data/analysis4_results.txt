@@ -1,0 +1,31 @@
+=== Analysis 4: predicting laps-until-pit ===
+33,561 green-flag laps from 59 dry races, 9 features
+target: mean 10.9, median 9, max 67 laps
+cores in use: 12
+
+running GroupKFold cross-validation (this is the slow part)...
+running leaky KFold for comparison...
+
+--- POSTER NUMBERS ---
+MAE 4.99 +/- 0.42 laps   (GroupKFold by race)
+    per-fold: 5.28, 5.62, 4.93, 4.72, 4.42
+    versus 6.70 laps for a global-mean baseline
+    versus 6.55 laps for a fixed-stint-length heuristic
+    (3.90 laps under a leaky plain KFold - do not report this)
+    improvement over the fixed-lap heuristic: 24%
+    leakage inflation: 22% better than honest - use as a veracity talking point
+
+fitting final model for feature importance...
+
+feature importance:
+  laps_remaining   0.206
+  pace_delta       0.181
+  tyre_life        0.170
+  compound         0.102
+  gap_ahead        0.096
+  gap_behind       0.080
+  position         0.071
+  lap_number       0.065
+  stint            0.028
+
+top 3: laps_remaining, pace_delta, tyre_life

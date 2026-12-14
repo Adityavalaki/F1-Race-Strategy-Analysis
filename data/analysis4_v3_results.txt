@@ -1,0 +1,32 @@
+=== Analysis 4 v3: predicting laps-until-pit ===
+33,561 green-flag laps, 59 dry races, 25 circuits, GroupKFold(5) by race
+
+method                          MAE    +/-   per-fold
+global mean                    6.70   0.25   6.79, 7.10, 6.68, 6.63, 6.31   [baseline]
+fixed stint (all)              6.55   0.34   6.57, 7.14, 6.09, 6.58, 6.39   [baseline]
+fixed stint per compound       6.25   0.41   6.25, 7.02, 5.82, 6.15, 6.01   [baseline]
+circuit history                6.18   0.83   7.02, 7.22, 5.81, 4.98, 5.87   [baseline]
+RF, v2 features                4.99   0.42   5.28, 5.62, 4.93, 4.72, 4.42   [model]
+RF, + circuit history          5.05   0.67   5.72, 5.92, 4.85, 4.11, 4.65   [model]
+HGB, + circuit history         5.06   0.66   5.70, 5.92, 4.94, 4.13, 4.64   [model]
+
+--- POSTER NUMBERS ---
+best model:    RF, v2 features  MAE 4.99 +/- 0.42 laps
+best baseline: circuit history  MAE 6.18 laps
+improvement over the STRONGEST baseline: 19%
+improvement over the v2 fixed-stint heuristic: 24%
+model beats the strongest baseline in 5/5 folds
+
+feature importance (RF + circuit history, mean over folds):
+  hist_remaining   0.589
+  pace_delta       0.061
+  laps_remaining   0.053
+  gap_ahead        0.051
+  position         0.050
+  lap_frac         0.050
+  gap_behind       0.049
+  hist_stint_len   0.035
+  lap_number       0.020
+  tyre_life        0.017
+  stint            0.014
+  compound         0.012

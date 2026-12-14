@@ -1,0 +1,243 @@
+race,attacker,defender,lap,lag,gap_before,tyre_age_delta,pit_loss,success,out_of_sequence
+2022 Bahrain Grand Prix,PER,SAI,43,1,2.883,-3.0,24.917,False,False
+2022 Bahrain Grand Prix,ALO,TSU,42,2,2.659,-4.0,24.539,False,False
+2022 Bahrain Grand Prix,RIC,HUL,17,2,2.067,0.0,24.931,True,False
+2022 Bahrain Grand Prix,MSC,ALB,12,1,2.826,0.0,25.188,True,False
+2022 Emilia Romagna Grand Prix,LEC,PER,49,1,2.756,1.0,30.059,False,False
+2022 Emilia Romagna Grand Prix,VET,MAG,17,1,2.93,0.0,30.486,True,False
+2022 Miami Grand Prix,ALO,GAS,15,1,0.787,0.0,21.596,False,False
+2022 Spanish Grand Prix,SAI,RIC,10,1,1.537,0.0,22.26,True,False
+2022 Spanish Grand Prix,SAI,TSU,10,1,0.632,-3.0,22.26,True,False
+2022 Spanish Grand Prix,ALO,RIC,10,1,2.488,3.0,22.389,True,False
+2022 Spanish Grand Prix,ALO,TSU,10,1,1.583,0.0,22.389,True,False
+2022 Spanish Grand Prix,TSU,MSC,11,1,1.672,2.0,23.071,True,False
+2022 Spanish Grand Prix,RIC,MSC,11,1,1.414,-1.0,22.118,True,False
+2022 Spanish Grand Prix,STR,GAS,27,2,0.438,1.0,23.398,False,False
+2022 Spanish Grand Prix,ALB,STR,11,3,2.784,3.0,23.406,False,False
+2022 Azerbaijan Grand Prix,PER,VER,16,2,2.358,0.0,23.395,False,False
+2022 Azerbaijan Grand Prix,ALB,STR,29,1,0.625,10.0,21.529,True,True
+2022 British Grand Prix,ALO,NOR,33,1,2.089,1.0,28.691,False,False
+2022 British Grand Prix,STR,GAS,15,1,0.79,-2.0,28.638,False,False
+2022 British Grand Prix,MSC,RIC,19,1,0.335,1.0,29.152,True,False
+2022 British Grand Prix,LAT,OCO,19,3,2.579,0.0,28.787,True,False
+2022 Austrian Grand Prix,MAG,OCO,15,1,2.159,0.0,22.105,False,False
+2022 Austrian Grand Prix,ALB,GAS,11,1,0.679,0.0,22.297,True,False
+2022 Austrian Grand Prix,ALB,RIC,11,1,2.372,0.0,22.297,False,False
+2022 Austrian Grand Prix,ZHO,TSU,24,2,1.213,0.0,22.599,False,False
+2022 Austrian Grand Prix,RIC,NOR,12,2,2.282,0.0,21.362,False,False
+2022 Austrian Grand Prix,NOR,MAG,14,1,2.866,0.0,22.708,False,False
+2022 Austrian Grand Prix,NOR,MSC,14,2,2.12,0.0,22.708,True,False
+2022 Austrian Grand Prix,MSC,OCO,43,1,2.92,0.0,22.923000000000002,False,False
+2022 Belgian Grand Prix,GAS,MAG,10,1,2.159,0.0,22.831,True,False
+2022 Belgian Grand Prix,MAG,NOR,11,2,2.996,0.0,26.79,False,False
+2022 Belgian Grand Prix,MAG,TSU,27,3,2.031,-7.0,23.419,False,True
+2022 Belgian Grand Prix,OCO,STR,12,3,0.822,1.0,23.525,True,False
+2022 Belgian Grand Prix,NOR,RIC,29,3,2.743,1.0,23.666,True,False
+2022 Belgian Grand Prix,MSC,LAT,14,1,2.153,-2.0,24.175,True,False
+2022 Dutch Grand Prix,GAS,ALO,11,1,1.926,-3.0,18.795,False,False
+2022 Dutch Grand Prix,GAS,TSU,11,2,2.331,0.0,18.795,False,False
+2022 Dutch Grand Prix,ALO,MSC,12,1,2.42,0.0,19.552,True,False
+2022 Dutch Grand Prix,ALO,TSU,12,1,0.254,3.0,19.552,True,False
+2022 Dutch Grand Prix,STR,NOR,16,1,2.554,0.0,20.233,False,False
+2022 Dutch Grand Prix,MAG,VET,34,1,2.662,6.0,23.786,False,True
+2022 Dutch Grand Prix,RIC,ZHO,11,1,2.138,0.0,19.637,False,False
+2022 Dutch Grand Prix,VET,RIC,9,2,0.371,0.0,22.383,True,False
+2022 Dutch Grand Prix,VET,ZHO,9,3,2.421,0.0,22.383,False,False
+2022 Dutch Grand Prix,LAT,MAG,13,1,1.585,0.0,20.318,False,False
+2022 Italian Grand Prix,GAS,RIC,18,1,0.945,0.0,25.363,False,False
+2022 Italian Grand Prix,ZHO,DEV,18,1,0.942,0.0,25.364,False,False
+2022 United States Grand Prix,ZHO,TSU,9,1,0.398,0.0,27.3,False,False
+2022 United States Grand Prix,HAM,VER,34,1,1.532,-1.0,24.167,True,False
+2022 United States Grand Prix,MSC,NOR,33,1,0.739,4.0,24.661,False,False
+2022 United States Grand Prix,RUS,PER,36,2,0.832,-1.0,24.517,False,False
+2022 United States Grand Prix,BOT,GAS,10,1,1.154,0.0,24.995,False,False
+2022 Mexico City Grand Prix,TSU,NOR,29,2,2.904,0.0,22.493,False,False
+2022 Mexico City Grand Prix,LAT,MSC,23,1,1.809,5.0,23.824,False,True
+2022 São Paulo Grand Prix,VER,ALB,23,2,1.096,3.0,31.754,False,False
+2022 São Paulo Grand Prix,PER,HAM,47,1,2.552,-6.0,23.272,False,True
+2022 São Paulo Grand Prix,LAT,VER,20,3,0.069,-7.0,28.855,False,True
+2022 Abu Dhabi Grand Prix,STR,TSU,13,1,0.947,0.0,21.774,True,False
+2022 Abu Dhabi Grand Prix,ALB,ZHO,12,3,2.769,0.0,21.729,True,False
+2023 Bahrain Grand Prix,GAS,HUL,9,2,1.911,3.0,25.906,True,False
+2023 Bahrain Grand Prix,GAS,ZHO,9,3,0.501,0.0,25.906,True,False
+2023 Bahrain Grand Prix,GAS,ALB,25,1,2.81,-2.0,24.922,False,False
+2023 Bahrain Grand Prix,GAS,TSU,25,1,1.199,-1.0,24.922,True,False
+2023 Bahrain Grand Prix,STR,RUS,30,1,2.096,2.0,24.624,True,False
+2023 Bahrain Grand Prix,DEV,ZHO,11,1,1.298,0.0,24.984,True,False
+2023 Bahrain Grand Prix,TSU,ALB,10,1,2.976,0.0,25.249,False,False
+2023 Bahrain Grand Prix,TSU,SAR,10,2,0.97,0.0,25.249,True,False
+2023 Bahrain Grand Prix,ALB,OCO,11,1,2.537,3.0,25.015,True,False
+2023 Bahrain Grand Prix,NOR,ALB,10,1,1.015,0.0,32.749,False,False
+2023 Saudi Arabian Grand Prix,MAG,HUL,8,3,0.619,0.0,20.922,True,False
+2023 Saudi Arabian Grand Prix,ZHO,GAS,11,3,2.418,0.0,21.687,False,False
+2023 Azerbaijan Grand Prix,GAS,ALB,5,2,1.991,0.0,20.281,False,False
+2023 Azerbaijan Grand Prix,GAS,SAR,5,3,0.648,0.0,20.281,True,False
+2023 Azerbaijan Grand Prix,ALB,PIA,7,1,1.671,0.0,21.078,False,False
+2023 Azerbaijan Grand Prix,ALB,TSU,7,1,2.767,0.0,21.078,False,False
+2023 Miami Grand Prix,HAM,OCO,37,2,1.457,0.0,22.187,True,False
+2023 Miami Grand Prix,GAS,RUS,15,2,2.935,0.0,22.453,False,False
+2023 Miami Grand Prix,BOT,LEC,15,2,2.857,0.0,23.234,False,False
+2023 Miami Grand Prix,SAR,PIA,2,3,2.083,0.0,48.906,False,False
+2023 Spanish Grand Prix,TSU,OCO,34,1,2.833,-3.0,22.047,True,False
+2023 Spanish Grand Prix,DEV,MAG,9,1,0.837,0.0,22.499,False,False
+2023 Spanish Grand Prix,HUL,TSU,8,2,1.108,-3.0,22.531,True,False
+2023 Spanish Grand Prix,ALB,BOT,37,2,1.368,11.0,23.531,True,True
+2023 Canadian Grand Prix,GAS,HUL,10,1,2.813,0.0,27.5,False,False
+2023 Canadian Grand Prix,HUL,ZHO,31,1,0.622,-1.0,24.187,True,False
+2023 Canadian Grand Prix,SAI,LEC,38,1,1.782,0.0,24.156,False,False
+2023 Austrian Grand Prix,OCO,ALB,40,1,2.357,0.0,30.437,False,False
+2023 Austrian Grand Prix,RUS,GAS,41,3,1.943,0.0,21.688,True,False
+2023 Austrian Grand Prix,BOT,PIA,21,1,0.963,-14.0,31.797,False,True
+2023 Austrian Grand Prix,BOT,TSU,40,3,2.112,-2.0,21.968,True,False
+2023 Austrian Grand Prix,PIA,TSU,22,1,1.293,13.0,29.906,False,True
+2023 British Grand Prix,PER,GAS,28,3,1.246,0.0,28.062,True,False
+2023 Hungarian Grand Prix,NOR,PIA,17,1,2.066,2.0,21.547,True,False
+2023 Hungarian Grand Prix,LEC,SAI,43,1,1.85,2.0,21.421,True,False
+2023 Hungarian Grand Prix,SAR,MAG,13,1,1.333,0.0,23.999,False,False
+2023 Belgian Grand Prix,NOR,ALB,5,2,1.04,0.0,24.984,False,False
+2023 Belgian Grand Prix,NOR,SAI,5,2,2.02,0.0,24.984,True,False
+2023 Belgian Grand Prix,OCO,ALB,6,1,2.144,0.0,23.078,False,False
+2023 Belgian Grand Prix,OCO,SAI,6,1,1.803,0.0,23.078,True,False
+2023 Belgian Grand Prix,STR,GAS,20,3,0.5,0.0,25.328,True,False
+2023 Belgian Grand Prix,BOT,SAI,6,1,2.69,0.0,23.39,True,False
+2023 Belgian Grand Prix,BOT,SAR,6,2,0.395,0.0,23.39,True,False
+2023 Belgian Grand Prix,BOT,MAG,24,1,2.052,1.0,23.813,True,False
+2023 Belgian Grand Prix,ZHO,SAR,7,1,1.337,0.0,24.422,True,False
+2023 Belgian Grand Prix,ALB,TSU,7,2,2.721,0.0,25.015,False,False
+2023 Belgian Grand Prix,MAG,BOT,5,1,2.284,0.0,23.64,True,False
+2023 Belgian Grand Prix,MAG,SAR,5,3,2.809,0.0,23.64,True,False
+2023 Belgian Grand Prix,MAG,ZHO,5,2,1.773,0.0,23.64,True,False
+2023 Belgian Grand Prix,RIC,ZHO,5,2,2.517,0.0,22.859,True,False
+2023 Belgian Grand Prix,RIC,MAG,22,3,2.294,0.0,23.313,False,False
+2023 Belgian Grand Prix,SAR,ZHO,24,1,2.394,1.0,23.968,True,False
+2023 Italian Grand Prix,GAS,ZHO,10,1,1.59,0.0,27.375,False,False
+2023 Italian Grand Prix,ZHO,HUL,11,3,2.874,3.0,24.39,True,False
+2023 Italian Grand Prix,ZHO,LAW,11,2,2.041,3.0,24.39,False,False
+2023 Italian Grand Prix,ZHO,SAR,11,3,1.39,3.0,24.39,True,False
+2023 Italian Grand Prix,NOR,PIA,22,1,0.829,0.0,23.703,True,False
+2023 Italian Grand Prix,RUS,PER,19,2,1.551,0.0,24.141,False,False
+2023 Japanese Grand Prix,HAM,SAI,16,2,2.119,0.0,24.828,False,False
+2023 Japanese Grand Prix,ALO,OCO,25,3,0.374,10.0,24.14,True,True
+2023 Japanese Grand Prix,TSU,LAW,9,1,1.689,-3.0,22.797,True,False
+2023 Japanese Grand Prix,HUL,LAW,8,2,2.877,0.0,23.484,False,False
+2023 Japanese Grand Prix,HUL,TSU,8,1,1.492,3.0,23.484,False,False
+2023 Qatar Grand Prix,ALO,PIA,11,1,2.815,1.0,28.422,False,False
+2023 Qatar Grand Prix,OCO,LEC,10,2,2.347,1.0,28.953,False,False
+2023 Qatar Grand Prix,GAS,NOR,11,2,1.555,0.0,28.343,False,False
+2023 Qatar Grand Prix,TSU,GAS,9,2,2.844,7.0,27.765,False,True
+2023 United States Grand Prix,SAR,HUL,32,2,1.178,-8.0,25.593,False,True
+2023 United States Grand Prix,HUL,STR,19,1,2.583,0.0,26.687,False,False
+2023 United States Grand Prix,BOT,ALB,28,1,2.286,0.0,25.046,False,False
+2023 United States Grand Prix,ZHO,ALB,27,2,1.197,-1.0,24.734,False,False
+2023 Mexico City Grand Prix,SAR,MAG,22,1,0.786,0.0,23.953,True,False
+2023 São Paulo Grand Prix,RUS,PER,19,1,1.947,0.0,23.75,False,False
+2023 São Paulo Grand Prix,RUS,GAS,45,1,1.383,-7.0,23.922,False,True
+2023 São Paulo Grand Prix,ZHO,BOT,15,3,1.765,0.0,24.016,False,False
+2023 Las Vegas Grand Prix,SAR,HAM,15,2,0.262,0.0,21.406,True,False
+2023 Las Vegas Grand Prix,SAR,PIA,15,1,0.837,1.0,21.406,False,False
+2023 Las Vegas Grand Prix,TSU,HUL,10,2,2.688,0.0,20.578,False,False
+2023 Abu Dhabi Grand Prix,RUS,LEC,34,1,1.976,-3.0,22.14,False,False
+2023 Abu Dhabi Grand Prix,NOR,RUS,33,1,2.861,0.0,21.562,False,False
+2023 Abu Dhabi Grand Prix,PIA,RUS,13,1,1.52,0.0,21.609,False,False
+2023 Abu Dhabi Grand Prix,ALO,PIA,12,1,1.255,0.0,22.343,False,False
+2023 Abu Dhabi Grand Prix,ALO,RUS,12,2,2.421,0.0,22.343,False,False
+2023 Abu Dhabi Grand Prix,HAM,GAS,15,2,0.618,0.0,22.187,True,False
+2023 Abu Dhabi Grand Prix,HAM,PER,15,2,2.036,0.0,22.187,False,False
+2023 Abu Dhabi Grand Prix,HAM,ALO,35,1,1.926,4.0,22.031,False,False
+2023 Abu Dhabi Grand Prix,OCO,GAS,15,2,1.571,0.0,22.047,True,False
+2023 Abu Dhabi Grand Prix,OCO,PER,15,2,2.989,0.0,22.047,False,False
+2023 Abu Dhabi Grand Prix,SAR,ALB,15,1,1.897,0.0,22.155,False,False
+2023 Abu Dhabi Grand Prix,MAG,RIC,5,2,2.475,0.0,22.703,False,False
+2024 Bahrain Grand Prix,LEC,PER,11,1,1.316,0.0,24.048,False,False
+2024 Bahrain Grand Prix,NOR,LEC,33,1,2.561,2.0,24.8,False,False
+2024 Bahrain Grand Prix,HAM,PIA,33,1,2.181,0.0,24.119,True,False
+2024 Bahrain Grand Prix,PIA,NOR,12,1,2.109,0.0,25.416,False,False
+2024 Bahrain Grand Prix,STR,GAS,9,3,0.446,0.0,24.354,True,False
+2024 Bahrain Grand Prix,ZHO,MAG,9,2,0.689,0.0,25.141,True,False
+2024 Bahrain Grand Prix,RIC,ALB,35,1,1.69,-2.0,24.769,True,False
+2024 Bahrain Grand Prix,TSU,ALO,14,1,2.486,3.0,24.673000000000002,False,False
+2024 Bahrain Grand Prix,GAS,RIC,12,1,0.896,3.0,29.802,False,False
+2024 Australian Grand Prix,MAG,BOT,7,1,1.958,1.0,18.213,True,False
+2024 Australian Grand Prix,TSU,STR,36,1,2.561,2.0,17.478,False,False
+2024 Australian Grand Prix,ALB,BOT,6,2,1.604,1.0,17.573,True,False
+2024 Australian Grand Prix,ALB,MAG,6,1,0.478,0.0,17.573,True,False
+2024 Australian Grand Prix,HAM,RUS,7,1,2.814,0.0,17.543,False,False
+2024 Australian Grand Prix,HAM,STR,7,1,1.57,1.0,17.543,False,False
+2024 Australian Grand Prix,HAM,TSU,7,2,0.466,0.0,17.543,True,False
+2024 Japanese Grand Prix,PIA,ALO,12,1,1.437,0.0,23.445,False,False
+2024 Japanese Grand Prix,HUL,ZHO,5,2,0.651,-1.0,23.683,True,False
+2024 Japanese Grand Prix,BOT,TSU,6,1,0.681,2.0,24.683,True,False
+2024 Chinese Grand Prix,STR,GAS,35,3,2.465,3.0,34.703,False,False
+2024 Chinese Grand Prix,TSU,GAS,8,3,2.464,0.0,23.059,True,False
+2024 Chinese Grand Prix,ZHO,HAM,8,1,2.269,0.0,23.244,False,False
+2024 Chinese Grand Prix,HUL,BOT,8,1,0.603,0.0,22.995,True,False
+2024 Chinese Grand Prix,HUL,STR,8,1,2.236,0.0,22.995,False,False
+2024 Miami Grand Prix,STR,HUL,11,1,1.365,-1.0,23.015,False,False
+2024 Miami Grand Prix,ALB,GAS,10,2,2.179,0.0,22.68,False,False
+2024 Miami Grand Prix,RUS,HAM,24,2,2.431,-3.0,22.848,False,False
+2024 Emilia Romagna Grand Prix,TSU,HUL,12,1,0.845,0.0,29.763,True,False
+2024 Emilia Romagna Grand Prix,RIC,TSU,11,1,2.432,0.0,30.128,False,False
+2024 Emilia Romagna Grand Prix,GAS,ALB,8,1,0.681,0.0,30.119,True,False
+2024 Emilia Romagna Grand Prix,GAS,SAR,30,1,1.881,8.0,30.576,True,True
+2024 Emilia Romagna Grand Prix,BOT,ALB,8,1,2.541,0.0,30.274,True,False
+2024 Emilia Romagna Grand Prix,ALO,BOT,7,1,2.72,0.0,31.355,False,False
+2024 Spanish Grand Prix,SAI,HAM,15,1,0.758,3.0,22.31,True,False
+2024 Spanish Grand Prix,HUL,OCO,12,1,2.638,3.0,22.646,False,False
+2024 Spanish Grand Prix,ZHO,BOT,9,2,2.839,0.0,22.465,True,False
+2024 Spanish Grand Prix,ZHO,MAG,9,1,1.393,0.0,22.465,True,False
+2024 Spanish Grand Prix,MAG,BOT,10,1,1.349,0.0,23.386,False,False
+2024 Spanish Grand Prix,TSU,MAG,9,1,2.851,0.0,22.003,False,False
+2024 Austrian Grand Prix,HAM,SAI,21,1,2.294,0.0,21.653,False,False
+2024 Austrian Grand Prix,MAG,HUL,10,1,1.598,0.0,21.57,False,False
+2024 Austrian Grand Prix,RIC,MAG,37,1,1.991,0.0,20.914,False,False
+2024 Austrian Grand Prix,STR,TSU,20,1,2.822,-1.0,21.476,False,False
+2024 Austrian Grand Prix,BOT,STR,19,1,2.023,1.0,21.927,False,False
+2024 Austrian Grand Prix,BOT,STR,42,1,2.214,-1.0,21.937,False,False
+2024 Austrian Grand Prix,ALO,RIC,35,2,1.344,0.0,34.022,False,False
+2024 Hungarian Grand Prix,NOR,PIA,45,2,2.051,-1.0,21.279,True,False
+2024 Hungarian Grand Prix,PER,TSU,28,1,1.975,0.0,21.323,False,False
+2024 Hungarian Grand Prix,RIC,ALB,28,1,2.365,1.0,21.394,True,False
+2024 Hungarian Grand Prix,ALB,ALO,6,1,1.52,2.0,22.081,False,False
+2024 Hungarian Grand Prix,MAG,ALO,6,1,2.321,2.0,21.891,False,False
+2024 Hungarian Grand Prix,OCO,RIC,6,1,2.304,0.0,21.942,False,False
+2024 Hungarian Grand Prix,ZHO,SAR,7,1,1.128,-1.0,21.931,False,False
+2024 Belgian Grand Prix,LEC,HAM,25,1,2.421,1.0,23.394,False,False
+2024 Belgian Grand Prix,PER,LEC,11,1,2.344,0.0,22.637,False,False
+2024 Belgian Grand Prix,OCO,ALO,12,1,2.727,0.0,23.447,False,False
+2024 Belgian Grand Prix,RIC,BOT,8,3,0.728,0.0,22.657,True,False
+2024 Belgian Grand Prix,RIC,GAS,8,1,1.572,0.0,22.657,True,False
+2024 Belgian Grand Prix,RIC,ALB,21,2,0.798,0.0,22.231,True,False
+2024 Belgian Grand Prix,GAS,OCO,9,3,1.31,0.0,23.017,True,False
+2024 Belgian Grand Prix,BOT,OCO,11,1,2.065,0.0,23.196,False,False
+2024 Belgian Grand Prix,HUL,RIC,7,1,2.148,0.0,23.557,False,False
+2024 Belgian Grand Prix,RUS,PER,10,1,2.557,0.0,22.684,False,False
+2024 Belgian Grand Prix,RUS,PIA,10,1,1.018,0.0,22.684,False,False
+2024 Dutch Grand Prix,LEC,RUS,24,1,1.514,0.0,20.821,True,False
+2024 Dutch Grand Prix,ALB,BOT,12,3,2.205,0.0,21.282,True,False
+2024 Italian Grand Prix,NOR,LEC,14,1,0.953,0.0,24.172,True,False
+2024 Italian Grand Prix,RUS,PER,33,2,0.539,-12.0,26.309,False,True
+2024 Italian Grand Prix,RIC,ALO,11,1,1.098,1.0,30.393,False,False
+2024 Italian Grand Prix,GAS,BOT,30,3,1.098,11.0,24.182,True,True
+2024 Italian Grand Prix,BOT,STR,33,3,1.444,-18.0,24.475,False,True
+2024 Azerbaijan Grand Prix,PER,PIA,13,2,2.063,0.0,20.496,False,False
+2024 Azerbaijan Grand Prix,COL,ALO,10,1,1.474,1.0,20.495,False,False
+2024 Singapore Grand Prix,BOT,ZHO,33,1,2.376,0.0,30.611,False,False
+2024 Singapore Grand Prix,RIC,ALB,10,1,2.278,0.0,30.365,False,False
+2024 Singapore Grand Prix,RIC,MAG,46,3,1.602,-18.0,29.168,True,True
+2024 United States Grand Prix,MAG,GAS,17,1,2.409,0.0,24.034,True,False
+2024 Las Vegas Grand Prix,HAM,SAI,27,1,1.088,2.0,21.411,True,False
+2024 Las Vegas Grand Prix,SAI,LEC,28,3,2.515,1.0,20.841,True,False
+2024 Las Vegas Grand Prix,LEC,SAI,9,1,2.597,0.0,21.274,False,False
+2024 Las Vegas Grand Prix,LEC,VER,9,2,0.799,0.0,21.274,False,False
+2024 Las Vegas Grand Prix,PIA,HAM,10,3,2.04,0.0,27.791,False,False
+2024 Las Vegas Grand Prix,HUL,PER,14,3,0.474,0.0,21.555,True,False
+2024 Las Vegas Grand Prix,TSU,HAM,10,3,0.716,0.0,21.289,False,False
+2024 Las Vegas Grand Prix,ZHO,HUL,11,3,1.76,-1.0,22.978,False,False
+2024 Las Vegas Grand Prix,ZHO,OCO,11,1,0.678,-1.0,22.978,True,False
+2024 Las Vegas Grand Prix,COL,BOT,16,1,0.708,0.0,21.141,True,False
+2024 Las Vegas Grand Prix,COL,MAG,16,1,1.665,0.0,21.141,True,False
+2024 Las Vegas Grand Prix,COL,STR,26,2,1.889,8.0,21.247,True,True
+2024 Las Vegas Grand Prix,OCO,HUL,11,3,1.082,0.0,15.747,False,False
+2024 Abu Dhabi Grand Prix,STR,MAG,11,1,1.575,-1.0,23.265,True,False
+2024 Abu Dhabi Grand Prix,MAG,ALO,12,1,2.818,1.0,26.412,False,False
+2024 Abu Dhabi Grand Prix,MAG,STR,29,3,1.801,2.0,21.64,False,False

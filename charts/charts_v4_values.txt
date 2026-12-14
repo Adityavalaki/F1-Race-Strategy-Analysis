@@ -1,0 +1,26 @@
+=== chart 4: extra wear vs HARD (s/lap), race-clustered 95% CI ===
+2632 stints after 1% trim
+  SOFT   pooled       +0.0389  [+0.0202, +0.0577]  p=0.0000
+  SOFT   within race  +0.0196  [+0.0071, +0.0322]  p=0.0021
+  MEDIUM pooled       +0.0142  [+0.0038, +0.0247]  p=0.0078
+  MEDIUM within race  +0.0165  [+0.0081, +0.0249]  p=0.0001
+  pooled / within, SOFT: 1.98x
+
+=== chart 5: detection power (% of trials, p<0.05) ===
+  within-race: 2:14%, 3:21.5%, 5:30.5%, 8:30.5%, 12:40.5%, 16:56.5%, 20:66%, 30:83%, 40:97%, 59:100%
+  pooled:      1:10%, 2:34%, 3:46.7%, 5:59.7%, 8:74%, 12:82.7%, 16:91.7%, 20:96.3%, 30:99.3%, 40:100%, 59:100%
+  30 races = 21,294,600 rows, 6.47 GB raw
+
+=== chart 6: undercut success, logistic n=223, race-clustered SE ===
+  gap odds ratio per +1 s: 0.42
+  model at 0.5 s: 66%  [54%, 76%]
+  model at 1.0 s: 55%  [44%, 66%]
+  model at 1.5 s: 45%  [33%, 56%]
+  model at 2.0 s: 34%  [23%, 48%]
+  model at 2.5 s: 25%  [14%, 40%]
+  model at 3.0 s: 18%  [8%, 34%]
+  observed 0-1 s: 34/47 = 72%  Wilson [58%, 83%]
+  observed 1-2 s: 29/69 = 42%  Wilson [31%, 54%]
+  observed 2-3 s: 33/107 = 31%  Wilson [23%, 40%]
+
+=== diagram: removed footer rows 2060-2095; kept 0-2047 of 2103 px ===

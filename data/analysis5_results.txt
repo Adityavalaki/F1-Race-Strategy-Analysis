@@ -1,0 +1,22 @@
+=== Analysis 5: detection power vs data volume ===
+source: 2686 driver-stints from 59 dry races
+test: SOFT vs HARD degradation slope, Mann-Whitney U, alpha=0.05, 300 trials per point
+
+ races   stints   telemetry rows   detected   median p
+     1       44          709,820        10%     1.0000
+     2       92        1,419,640        34%     0.3070
+     3      138        2,129,460        47%     0.0604
+     5      227        3,549,100        60%     0.0082
+     8      365        5,678,560        74%     0.0008
+    12      546        8,517,840        83%     0.0000
+    16      731       11,357,120        92%     0.0000
+    20      912       14,196,400        96%     0.0000
+    30     1363       21,294,600        99%     0.0000
+    40     1817       28,392,800       100%     0.0000
+    59     2686       41,879,380       100%     0.0000
+
+80% detection power needs >= 12 races (546 stints, 8,517,840 telemetry rows, 2.5 GB)
+95% detection power needs >= 20 races (912 stints, 14,196,400 telemetry rows, 4.2 GB)
+
+the original 2-race analysis had only a 34% chance of detecting the effect
+it found nothing - that was a data volume failure, not a method failure

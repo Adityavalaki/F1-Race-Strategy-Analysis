@@ -1,0 +1,49 @@
+=== A2 robustness: compound effect on degradation (s/lap vs HARD) ===
+2632 stints after trimming the top/bottom 1% of slopes
+
+specification                                         SOFT-HARD            MEDIUM-HARD
+pooled (as in analysis2_results.txt)          +0.0389 (p=0.000)      +0.0142 (p=0.008)
++ circuit fixed effects                       +0.0198 (p=0.002)      +0.0141 (p=0.001)
++ race fixed effects                          +0.0167 (p=0.014)      +0.0116 (p=0.009)
++ race FE + stint number  [HEADLINE]          +0.0196 (p=0.002)      +0.0165 (p=0.000)
+
+headline estimate, 95% CI (race-clustered):
+  SOFT - HARD    +0.0196 s/lap  [+0.0071, +0.0322]  p=0.002
+  MEDIUM - HARD  +0.0165 s/lap  [+0.0081, +0.0249]  p=0.000
+
+median slope with and without the 0.03 s/lap fuel correction:
+  SOFT    corrected +0.065   raw +0.035
+  MEDIUM  corrected +0.041   raw +0.011
+  HARD    corrected +0.032   raw +0.002
+
+=== A3 robustness: logistic regression, 223 undercut attempts (gap <= 3s), race-clustered SE ===
+predictor        odds ratio           95% CI        p   per unit
+gap_before             0.42     [0.28, 0.62]   0.0000   +1 s gap
+tyre_age_delta         0.98     [0.76, 1.27]   0.8821   +1 lap older
+lag                    1.52     [0.91, 2.53]   0.1073   +1 lap later
+pit_loss               0.93     [0.86, 1.01]   0.0677   +1 s in pits
+
+predicted success by gap (other predictors at their median):
+  0.5s  66%
+  1.0s  55%
+  1.5s  45%
+  2.0s  34%
+  2.5s  25%
+  3.0s  18%
+
+=== A5 robustness: detection power, within-race estimator ===
+SOFT vs HARD, race + stint fixed effects, HC1 SE, alpha=0.05, 200 trials per point
+ races   stints   telemetry rows   detected
+     2       91        1,419,640        14%
+     3      134        2,129,460        22%
+     5      224        3,549,100        30%
+     8      361        5,678,560        30%
+    12      531        8,517,840        40%
+    16      719       11,357,120        56%
+    20      892       14,196,400        66%
+    30     1337       21,294,600        83%
+    40     1784       28,392,800        97%
+    59     2632       41,879,380       100%
+
+50% power needs >= 16 races (11,357,120 telemetry rows, 3.5 GB)
+80% power needs >= 30 races (21,294,600 telemetry rows, 6.5 GB)

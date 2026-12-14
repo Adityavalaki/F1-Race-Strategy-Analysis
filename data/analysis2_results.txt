@@ -1,0 +1,19 @@
+=== Analysis 2: tyre degradation, pooled across dry races ===
+2686 driver-stints from 59 dry races, 2022-2024
+fuel correction 0.03 s/lap | min 5 laps per stint
+
+compound   stints    median             95% CI     mean              IQR
+SOFT          415    +0.065   [+0.056, +0.073]   +0.072 [+0.022, +0.110]
+MEDIUM       1121    +0.041   [+0.038, +0.045]   +0.042 [-0.004, +0.079]
+HARD         1150    +0.032   [+0.028, +0.035]   +0.029 [-0.004, +0.060]
+
+pairwise tests (Mann-Whitney U, two-sided):
+  SOFT    vs MEDIUM   p=0.0000  -> DIFFERENT
+  SOFT    vs HARD     p=0.0000  -> DIFFERENT
+  MEDIUM  vs HARD     p=0.0000  -> DIFFERENT
+
+--- MEDIUM-COMPOUND FILTER CHECK (the Bahrain n=0 question) ---
+  SOFT      8011 raw laps ->   5670 kept (71%)
+  MEDIUM   23706 raw laps ->  18676 kept (79%)
+  HARD     31983 raw laps ->  26640 kept (83%)
+  no race loses all its MEDIUM laps to filtering.
